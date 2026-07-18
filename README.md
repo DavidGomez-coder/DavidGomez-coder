@@ -10,7 +10,3 @@ Computer Engineer with a Master's in Computer Engineering and Cybersecurity, spe
 - **Cybersecurity**: Data protection, secure coding practices, security by design, networks design
 - **Maths & Physcis**: Algorithms, problem-solving, computational modeling
 - **Tools & Platforms**: Git, Docker, Kubernetse, Linux, Kali
-
-## 📊 GitHub Highlights
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=DavidGomez-coder&stats_format=bytes&theme=dracula)
